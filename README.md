@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Zaki Qasim 👋
 
-<!--
-**Zakqas09/Zakqas09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Digital Software Development Student
 
-Here are some ideas to get you started:
+I'm currently studying **T Level Digital Software Development at Notre Dame College, Leeds**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about technology, software engineering and data analytics. I enjoy developing practical solutions, exploring new technologies and building projects that develop my technical skills.
+
+---
+
+### 💻 Areas of Interest
+- Software Engineering & Development
+- Python Programming
+- Web Development
+- Database Management & SQL
+- Data Analytics & Visualisation
+- Artificial Intelligence
+
+### 🛠️ Technologies & Tools
+- Python
+- HTML & CSS
+- JavaScript
+- SQL foundation~
+                                                                                                        
+- Git & GitHub
+
+### 🚀 Featured Projects
+*Projects currently being developed and added to my portfolio.*
+
+### 🎯 Career Goals
+I'm looking to gain industry experience through software development and data-related internships, while continuing to develop my programming, problem-solving and technical skills.
+
